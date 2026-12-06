@@ -4,3 +4,10 @@
 .env
 .env.local
 .env.*.local
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local research/scratch files
+How to build a secure app.txt
