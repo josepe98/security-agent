@@ -83,6 +83,9 @@ python3 security_agent.py --stealth https://example.com
 
 # Suppress specific findings
 python3 security_agent.py --skip csrf --skip '2fa' https://example.com
+
+# Quick runner: installs requests if missing, then runs the scanner
+./run_scan.sh https://example.com
 ```
 
 ### Flags
