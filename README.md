@@ -27,7 +27,7 @@ A Python-based web security scanner that performs passive and optional active ch
 | Mixed Content | HTTP resources loaded on HTTPS pages |
 | Tech Fingerprinting | Framework and CMS detection (Next.js, WordPress, Drupal, etc.) |
 | Version Disclosure | Server/framework version leakage in headers and HTML |
-| DNS Recon | Subdomain enumeration, SPF/DMARC/DKIM records, zone transfer attempts |
+| DNS Recon | Subdomain enumeration (DNS brute-force), SPF/DMARC records, MX records |
 | HTTP Methods | Dangerous methods enabled (PUT, DELETE, TRACE, CONNECT) |
 
 ### Active (opt-in via `--active`)
